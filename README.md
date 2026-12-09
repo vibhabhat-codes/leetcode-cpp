@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0994-rotting-oranges) |
 | [1051-height-checker](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1207-unique-number-of-occurrences) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0881-boats-to-save-people) |
+| [0977-squares-of-a-sorted-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2540-minimum-common-value](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/2540-minimum-common-value) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0846-hand-of-straights) |
 | [0881-boats-to-save-people](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/2343-query-kth-smallest-trimmed-number) |
