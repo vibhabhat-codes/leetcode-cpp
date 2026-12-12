@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -121,12 +122,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0079-word-search) |
 | [0257-binary-tree-paths](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0257-binary-tree-paths) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0079-word-search) |
 | [0417-pacific-atlantic-water-flow](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0417-pacific-atlantic-water-flow) |
 | [0994-rotting-oranges](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0994-rotting-oranges) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0242-valid-anagram) |
@@ -481,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0101-symmetric-tree) |
