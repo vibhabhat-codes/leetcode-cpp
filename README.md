@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0414-third-maximum-number) |
+| [0416-partition-equal-subset-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0417-pacific-atlantic-water-flow) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0455-assign-cookies) |
@@ -444,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0416-partition-equal-subset-sum) |
 | [0877-stone-game](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0877-stone-game) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1871-jump-game-vii](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1871-jump-game-vii) |
@@ -681,4 +683,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1051-height-checker) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
