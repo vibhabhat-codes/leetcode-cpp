@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0409-longest-palindrome) |
 | [0657-robot-return-to-origin](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0657-robot-return-to-origin) |
 | [0721-accounts-merge](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0721-accounts-merge) |
+| [1143-longest-common-subsequence](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1143-longest-common-subsequence) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1871-jump-game-vii](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1871-jump-game-vii) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/2343-query-kth-smallest-trimmed-number) |
@@ -447,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0416-partition-equal-subset-sum) |
 | [0877-stone-game](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0877-stone-game) |
+| [1143-longest-common-subsequence](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1143-longest-common-subsequence) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1871-jump-game-vii](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1871-jump-game-vii) |
 | [2573-find-the-string-with-lcp](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/2573-find-the-string-with-lcp) |
@@ -691,4 +693,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0416-partition-equal-subset-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
