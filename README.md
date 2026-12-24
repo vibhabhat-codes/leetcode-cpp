@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0069-sqrtx) |
@@ -436,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0118-pascals-triangle) |
@@ -697,4 +699,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/vibhabhat-codes/leetcode-cpp/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
